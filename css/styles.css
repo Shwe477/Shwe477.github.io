@@ -1,0 +1,298 @@
+/* Basic page styling */
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    font-style: normal;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #fff0f5;
+    color: #5c3a42;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #f8a9c4, #f4b6c2, #f7c8d8);
+    color: #4a2630;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+header p {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #d87093;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #c75b7a;
+    color: white;
+}
+
+/* Main content */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Sections */
+
+section {
+    background-color: #ffffff;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #f5c6d6;
+    box-shadow: 0 5px 15px rgba(216, 112, 147, 0.15);
+}
+
+/* Headings */
+
+h2 {
+    color: #c24f73;
+    border-bottom: 3px solid #f3a6bd;
+    padding-bottom: 8px;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+h3 {
+    color: #c75b7a;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Paragraphs */
+
+p {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Lists */
+
+li {
+    color: #65434d;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+li::marker {
+    color: #d87093;
+}
+
+/* Projects */
+
+article {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 2px solid #f5c6d6;
+    border-left: 5px solid #e58aa5;
+    border-radius: 8px;
+    background-color: #fff7fa;
+    transition: 0.3s;
+}
+
+article:hover {
+    background-color: #ffeaf1;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(216, 112, 147, 0.2);
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #f0b6c8;
+    padding: 10px;
+    text-align: left;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+th {
+    background-color: #d87093;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fff7fa;
+}
+
+tr:hover {
+    background-color: #ffeaf1;
+}
+
+/* Form */
+
+form {
+    max-width: 600px;
+    background-color: #fff7fa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #f5c6d6;
+}
+
+label {
+    color: #a84663;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+
+    border: 2px solid #f0b6c8;
+    border-radius: 6px;
+
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #d87093;
+    box-shadow: 0 0 6px rgba(216, 112, 147, 0.3);
+}
+
+input[type="radio"] {
+    width: auto;
+}
+
+/* Button */
+
+button {
+    background: linear-gradient(135deg, #e58aa5, #d87093);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+
+    border-radius: 7px;
+
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #c75b7a, #d87093);
+    transform: scale(1.05);
+    box-shadow: 0 5px 12px rgba(216, 112, 147, 0.3);
+}
+
+/* Links */
+
+a {
+    color: #c24f73;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+a:hover {
+    color: #a84663;
+}
+
+/* Map */
+
+iframe {
+    max-width: 100%;
+    border: 3px solid #f0b6c8 !important;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+    background: linear-gradient(135deg, #d87093, #c75b7a);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-top: 4px solid #f5c6d6;
+}
+
+footer p {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        text-align: center;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
